@@ -2,6 +2,10 @@
 
 # Laravel Rust Plausible
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-plausible?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-plausible/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-plausible/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-plausible/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-plausible?style=flat-square)](LICENSE.md)
+
 [Plausible Analytics script](https://plausible.io) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-plausible](https://github.com/jeffersongoncalves/laravel-plausible). The settings live in the same `settings` rows (group `plausible`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
